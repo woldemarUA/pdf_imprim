@@ -1,0 +1,15 @@
+[project]
+name = "pdf-imprim"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.2.15",
+    "langchain-openai>=1.1.16",
+    "openai>=2.32.0",
+    "pillow>=12.2.0",
+    "pymupdf>=1.27.2.2",
+    "pytesseract>=0.3.13",
+    "python-dotenv>=1.2.2",
+]
